@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mozaico Coach — The Ultimate Comfort Leader</title>
-<meta name="claude:search" content="Booking website for Mozaico Coach, a Kenyan intercity bus company. Choose a route between Nairobi and Kampala, Kisumu, Busia or Dar es Salaam, pick seats on a coach map, add a return trip and send the booking on WhatsApp. Navy, red and gold design.">
+<meta name="claude:search" content="Booking website for Mozaico Coach, a Kenyan intercity bus company. Choose a route from Nairobi to Kampala, Kisumu, Busia, Nakuru, Mombasa, Dar es Salaam, Kigali, Bujumbura or Goma, pick seats on a coach map, add a return trip and send the booking on WhatsApp. Brown, off-white and red design.">
 <meta name="description" content="Book Mozaico Coach seats between Nairobi, Kampala, Kisumu, Busia and Dar es Salaam. Choose your seats and send the booking on WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,27 +12,27 @@
 <style>
 /* ============================= TOKENS ============================= */
 :root{
-  --navy:#0B1E3D;
-  --navy-deep:#071023;
-  --navy-soft:#12294f;
+  --navy:#4A2E20;
+  --navy-deep:#2E1A11;
+  --navy-soft:#6B4430;
   --red:#E4231B;
   --red-deep:#A9130D;
-  --gold:#C9A24B;
-  --gold-soft:#E4CE94;
-  --cream:#F3ECDD;
-  --bg:#F6F7FA;
+  --gold:#C9A27A;
+  --gold-soft:#EBD9C3;
+  --cream:#F5ECE1;
+  --bg:#FAF6F1;
   --surface:#FFFFFF;
-  --ink:#0F1620;
-  --muted:#5B6472;
-  --line:#E4E7EE;
+  --ink:#2B1B12;
+  --muted:#6E5F55;
+  --line:#E7DCCF;
   --ok:#1E8E5A;
   --ok-soft:#E4F5EC;
   --taken:#C7CBD4;
   --radius-s:8px;
   --radius-m:14px;
   --radius-l:22px;
-  --shadow-1:0 2px 10px rgba(11,30,61,.06);
-  --shadow-2:0 18px 44px rgba(11,30,61,.16);
+  --shadow-1:0 2px 10px rgba(74,46,32,.06);
+  --shadow-2:0 18px 44px rgba(74,46,32,.16);
   --font-display:'Oswald',sans-serif;
   --font-body:'Manrope',sans-serif;
 }
@@ -41,25 +41,25 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0A1120;
-    --surface:#101a2e;
-    --ink:#EDEFF4;
-    --muted:#9aa4b8;
-    --line:#22304a;
-    --cream:#1b2740;
-    --ok-soft:#0f2b20;
-    --taken:#243252;
+    --bg:#1C120D;
+    --surface:#2A1C14;
+    --ink:#F4ECE4;
+    --muted:#BCA997;
+    --line:#46322A;
+    --cream:#32221A;
+    --ok-soft:#1d2a1c;
+    --taken:#4A362C;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0A1120;
-  --surface:#101a2e;
-  --ink:#EDEFF4;
-  --muted:#9aa4b8;
-  --line:#22304a;
-  --cream:#1b2740;
-  --ok-soft:#0f2b20;
-  --taken:#243252;
+  --bg:#1C120D;
+  --surface:#2A1C14;
+  --ink:#F4ECE4;
+  --muted:#BCA997;
+  --line:#46322A;
+  --cream:#32221A;
+  --ok-soft:#1d2a1c;
+  --taken:#4A362C;
 }
 *{box-sizing:border-box;}
 html{
@@ -116,7 +116,7 @@ h1,h2,h3,h4{font-family:var(--font-display);margin:0;line-height:1.08;letter-spa
 .nav{
   position:sticky;top:0;z-index:80;
   padding-top:env(safe-area-inset-top,0px);
-  background:rgba(11,30,61,.92);
+  background:rgba(74,46,32,.92);
   backdrop-filter:blur(10px);
   border-bottom:1px solid rgba(255,255,255,.08);
 }
@@ -495,9 +495,9 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.72);padding:60px 0 30
 <div class="wrap hero-inner">
 <div class="hero-badge">★ Scania and Marcopolo coaches</div>
 <h1>Travel bold.<br>Arrive in <em>style.</em></h1>
-<p class="lead">Mozaico Coach runs intercity coaches between Nairobi, Kampala, Kisumu, Busia and Dar es Salaam. Pick your route and seats online, then send the booking to our office on WhatsApp.</p>
+<p class="lead">Mozaico Coach runs intercity coaches from Nairobi to Kampala, Kisumu, Busia, Nakuru, Mombasa, Dar es Salaam, Kigali, Bujumbura and Goma. Pick your route and seats online, then send the booking to our office on WhatsApp.</p>
 <div class="hero-actions"><a href="#booking" class="btn btn-primary">Book Your Seat →</a><a href="#fares" class="btn btn-ghost">View Routes &amp; Fares</a></div>
-<div class="hero-stats"><div><b>4</b><span>Routes to book online</span></div><div><b>KES 4,000</b><span>Fares from, per seat</span></div><div><b>Return</b><span>Tickets available</span></div><div><b>WhatsApp</b><span>Seats &amp; payment confirmed</span></div></div>
+<div class="hero-stats"><div><b>9</b><span>Routes to book online</span></div><div><b>KES 800</b><span>Fares from, per seat</span></div><div><b>Return</b><span>Tickets available</span></div><div><b>WhatsApp</b><span>Seats &amp; payment confirmed</span></div></div>
 </div></header>
 
 <div class="wrap booking-wrap" id="booking"><div class="booking-card">
@@ -589,13 +589,13 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.72);padding:60px 0 30
 </div></div></section>
 
 <section class="section" id="fares"><div class="wrap">
-<div class="section-head reveal"><div class="eyebrow">Routes &amp; Fares</div><h2>Four routes,<br>one booking flow.</h2><p>Fares are per seat, one way, and the same in both directions. Return tickets are two one-way fares.</p></div>
+<div class="section-head reveal"><div class="eyebrow">Routes &amp; Fares</div><h2>Nine routes,<br>one booking flow.</h2><p>Fares are per seat, one way, and the same in both directions. Return tickets are two one-way fares.</p></div>
 <div class="fare-table-wrap reveal"><table class="fares"><thead><tr><th>Route</th><th>Classes</th><th>Fare</th><th></th></tr></thead><tbody id="fareTableBody"></tbody></table></div>
-<p class="fare-note">ⓘ The office confirms your exact fare and seats on WhatsApp before payment.</p>
+<p class="fare-note">ⓘ Fares for Nakuru, Mombasa, Kigali, Bujumbura and Goma are indicative. The office confirms your exact fare and seats on WhatsApp before payment.</p>
 </div></section>
 
 <section class="section" style="padding-top:0;"><div class="wrap">
-<div class="section-head reveal"><div class="eyebrow">Where We Go</div><h2>Towns on the Mozaico network.</h2><p>Online booking covers the four routes above. For any other town, ask the office on WhatsApp.</p></div>
+<div class="section-head reveal"><div class="eyebrow">Where We Go</div><h2>Towns on the Mozaico network.</h2><p>Online booking covers the routes above. For any other town, ask the office on WhatsApp.</p></div>
 <div class="country-tabs" id="countryTabs"></div><div class="dest-grid" id="destGrid"></div></div></section>
 
 <section class="section" id="faq"><div class="wrap" style="max-width:820px;">
@@ -615,10 +615,10 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.72);padding:60px 0 30
 
 <footer><div class="wrap">
 <div class="foot-grid">
-<div class="foot-brand"><div class="brand" style="color:#fff;"><span class="brand-mark">M</span><span class="brand-text"><b>MOZAICO</b><span>Ultimate Comfort Leader</span></span></div><p>Intercity coach travel between Kenya, Uganda and Tanzania.</p></div>
+<div class="foot-brand"><div class="brand" style="color:#fff;"><span class="brand-mark">M</span><span class="brand-text"><b>MOZAICO</b><span>Ultimate Comfort Leader</span></span></div><p>Intercity coach travel across Kenya, Uganda, Tanzania, Rwanda, Burundi and DRC.</p></div>
 <div><h5>Navigate</h5><a href="#booking">Book a ticket</a><a href="#fares">Routes &amp; fares</a><a href="#fleet">Our fleet</a><a href="#why">Why Mozaico</a><a href="#contact">Contact us</a></div>
-<div><h5>Routes</h5><a href="#booking">Nairobi ⇄ Kampala</a><a href="#booking">Nairobi ⇄ Kisumu</a><a href="#booking">Nairobi ⇄ Busia</a><a href="#booking">Nairobi ⇄ Dar es Salaam</a></div>
-<div><h5>Countries</h5><li>🇰🇪 Kenya</li><li>🇺🇬 Uganda</li><li>🇹🇿 Tanzania</li></div>
+<div><h5>Routes</h5><a href="#booking">Nairobi ⇄ Kampala</a><a href="#booking">Nairobi ⇄ Kisumu</a><a href="#booking">Nairobi ⇄ Busia</a><a href="#booking">Nairobi ⇄ Dar es Salaam</a><a href="#booking">Nairobi ⇄ Kigali</a><a href="#booking">Nairobi ⇄ Bujumbura</a><a href="#booking">Nairobi ⇄ Goma</a></div>
+<div><h5>Countries</h5><li>🇰🇪 Kenya</li><li>🇺🇬 Uganda</li><li>🇹🇿 Tanzania</li><li>🇷🇼 Rwanda</li><li>🇧🇮 Burundi</li><li>🇨🇩 DRC</li></div>
 </div>
 <div class="foot-bottom"><span>© <span id="yearNow">2026</span> Mozaico Coach. All rights reserved.</span><span><a href="tel:+254756864931">0756 864 931</a> · mozaico.co.ke</span></div>
 </div></footer>
@@ -629,13 +629,19 @@ const IMG={"hero": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEB
 document.querySelectorAll("img[data-i]").forEach(i=>i.src=IMG[i.dataset.i]);
 const LS={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const FC=[{name:"First class",fare:4000,cap:48,desc:"Per seat, one way"}];
+const BV=(b,v)=>[{name:"Business",fare:b,cap:48,desc:"Per seat, one way"},{name:"VIP",fare:v,cap:48,desc:"Per seat, one way"}];
 const ROUTES=[
 {id:"nbo-kla",from:"Nairobi",to:"Kampala",country:"🇺🇬",classes:FC},
 {id:"nbo-ksm",from:"Nairobi",to:"Kisumu",country:"🇰🇪",classes:FC},
 {id:"nbo-bsa",from:"Nairobi",to:"Busia",country:"🇰🇪",classes:FC},
-{id:"nbo-dar",from:"Nairobi",to:"Dar es Salaam",country:"🇹🇿",classes:[{name:"First class",fare:4500,cap:48,desc:"Per seat, one way"},{name:"VIP",fare:5500,cap:48,desc:"Per seat, one way"}]}];
-const CITIES={"🇰🇪 Kenya":["Nairobi","Kisumu","Busia"],"🇺🇬 Uganda":["Kampala"],"🇹🇿 Tanzania":["Dar es Salaam"]};
-const TOWNS={"🇰🇪 Kenya":["Mombasa","Nairobi","Nakuru","Kisumu","Kitale","Malindi"],"🇺🇬 Uganda":["Kampala","Jinja","Mbarara","Kabale","Kisoro","Kagitumba"],"🇹🇿 Tanzania":["Arusha","Mbezi Magufuli","Kabanga","Dodoma","Kahama","Singida"],"🇧🇮 Burundi":["Kobero","Ngozi","Sioni, Bujumbura"]};
+{id:"nbo-dar",from:"Nairobi",to:"Dar es Salaam",country:"🇹🇿",classes:[{name:"First class",fare:4500,cap:48,desc:"Per seat, one way"},{name:"VIP",fare:5500,cap:48,desc:"Per seat, one way"}]},
+{id:"nbo-nak",from:"Nairobi",to:"Nakuru",country:"🇰🇪",classes:BV(800,1500)},
+{id:"mba-nbo",from:"Mombasa",to:"Nairobi",country:"🇰🇪",classes:BV(1500,2500)},
+{id:"nbo-kgl",from:"Nairobi",to:"Kigali",country:"🇷🇼",classes:BV(5500,10000)},
+{id:"nbo-buj",from:"Nairobi",to:"Bujumbura",country:"🇧🇮",classes:BV(7500,9000)},
+{id:"nbo-goma",from:"Nairobi",to:"Goma",country:"🇨🇩",classes:BV(9500,13000)}];
+const CITIES={"🇰🇪 Kenya":["Nairobi","Mombasa","Nakuru","Kisumu","Busia"],"🇺🇬 Uganda":["Kampala"],"🇹🇿 Tanzania":["Dar es Salaam"],"🇷🇼 Rwanda":["Kigali"],"🇧🇮 Burundi":["Bujumbura"],"🇨🇩 DRC":["Goma"]};
+const TOWNS={"🇰🇪 Kenya":["Mombasa","Nairobi","Nakuru","Kisumu","Kitale","Malindi"],"🇺🇬 Uganda":["Kampala","Jinja","Mbarara","Kabale","Kisoro","Kagitumba"],"🇹🇿 Tanzania":["Arusha","Mbezi Magufuli","Kabanga","Dodoma","Kahama","Singida"],"🇧🇮 Burundi":["Kobero","Ngozi","Sioni, Bujumbura","Bujumbura"],"🇷🇼 Rwanda":["Kigali"],"🇨🇩 DRC":["Goma"]};
 const OFF={Nairobi:["Duruma Road, Evamay House, opposite Sayern Supermarket","Dumberi Road, opposite Kampala Business Centre"],Kampala:["Namayiba Bus Park, next to Namayiba Park Hotel"],Kisumu:["Behind Naselica Hotel, next to Galaxy Shuttle"],Busia:["At the border exit"]};
 const WA="254756864931";
 let state={step:1,from:"",to:"",date:"",passengers:1,phone:"",dep:"",trip:"One way",rdate:"",rdep:"",route:null,cls:null,seats:[],name:"",board:"",notes:"",ref:""};
